@@ -1,6 +1,9 @@
 # Microfrontends, done carefully
 
 [![CI](https://github.com/nikolai-tatianenko/microfrontends-examples/actions/workflows/ci.yml/badge.svg)](https://github.com/nikolai-tatianenko/microfrontends-examples/actions/workflows/ci.yml)
+[![Storybook](https://img.shields.io/badge/Storybook-design_system-FF4785?logo=storybook&logoColor=white)](https://nikolai-tatianenko.github.io/microfrontends-examples/)
+[![WCAG 2.2 AAA](https://img.shields.io/badge/WCAG_2.2-AAA-2e7d32)](docs/accessibility.md)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A blog assembled **at runtime in the browser** from independently built and deployed pieces: a React shell,
 three React remotes (one styled with **shadcn/ui + Tailwind v4**, the rest with MUI), a **Vue 3** remote, a GraphQL API and
@@ -9,6 +12,12 @@ a shared design system, all behind one origin. The apps are built with **Rspack*
 The point is not that it can be done, but **how it fails and how you know it still works**: contained errors,
 a typed host/remote contract, four test layers, visual regression, and a CI pipeline that reports its results
 in the pull request.
+
+<p align="center">
+  <img src="docs/img/guided-tour.gif" alt="The guided tour walks through the shell, the landing, marketing and auth remotes, each labelled with its owner" width="720">
+</p>
+
+<p align="center"><b>The built-in tour</b>: five steps across three different micro-apps. &nbsp;·&nbsp; <a href="https://nikolai-tatianenko.github.io/microfrontends-examples/"><b>Design system in Storybook</b></a> (tokens, contrast matrix, light and dark)</p>
 
 <p align="center">
   <img src="e2e/visual/__screenshots__/pages.spec.ts/dashboard-light.png" alt="Vue dashboard remote rendered inside the React shell" width="720">
@@ -150,18 +159,19 @@ docs/               architecture (Mermaid), ADRs, CI guide
 
 ## Commands
 
-| Command                                               | What it does                                                        |
-| ----------------------------------------------------- | ------------------------------------------------------------------- |
-| `pnpm dev`                                            | all dev servers (HMR); remotes also run standalone                  |
-| `pnpm dev:portless` · `pnpm ui:portless`              | the same, behind named `.localhost` URLs (needs portless, Node 24+) |
-| `pnpm test` / `pnpm test:integration`                 | unit / integration tests, JUnit + coverage to `reports/`            |
-| `pnpm build && pnpm e2e`                              | production build, then Playwright against it                        |
-| `pnpm visual` · `pnpm visual:update`                  | visual regression · regenerate baselines **in the Linux container** |
-| `pnpm storybook`                                      | design system: Foundations pages, 39 stories (light/dark, a11y)     |
-| `pnpm tokens:build` · `pnpm design:check`             | regenerate the tokens · generated files fresh, no color literals    |
-| `pnpm lint` · `pnpm typecheck` · `pnpm format:check`  | static gates                                                        |
-| `pnpm knip` · `pnpm audit:prod` · `pnpm bundle:check` | unused code and dependencies · known vulnerabilities · size budget  |
-| `pnpm commit`                                         | Commitizen prompt that writes a Conventional Commit                 |
+| Command                                               | What it does                                                           |
+| ----------------------------------------------------- | ---------------------------------------------------------------------- |
+| `pnpm dev`                                            | all dev servers (HMR); remotes also run standalone                     |
+| `pnpm dev:portless` · `pnpm ui:portless`              | the same, behind named `.localhost` URLs (needs portless, Node 24+)    |
+| `pnpm test` / `pnpm test:integration`                 | unit / integration tests, JUnit + coverage to `reports/`               |
+| `pnpm build && pnpm e2e`                              | production build, then Playwright against it                           |
+| `pnpm visual` · `pnpm visual:update`                  | visual regression · regenerate baselines **in the Linux container**    |
+| `pnpm demo:tour`                                      | re-record `docs/img/guided-tour.gif` from the built app (needs ffmpeg) |
+| `pnpm storybook`                                      | design system: Foundations pages, 39 stories (light/dark, a11y)        |
+| `pnpm tokens:build` · `pnpm design:check`             | regenerate the tokens · generated files fresh, no color literals       |
+| `pnpm lint` · `pnpm typecheck` · `pnpm format:check`  | static gates                                                           |
+| `pnpm knip` · `pnpm audit:prod` · `pnpm bundle:check` | unused code and dependencies · known vulnerabilities · size budget     |
+| `pnpm commit`                                         | Commitizen prompt that writes a Conventional Commit                    |
 
 ## Git hooks
 

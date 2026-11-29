@@ -28,6 +28,7 @@
     "format:check": "prettier --check .",
     "storybook": "pnpm --filter @blog/ui storybook",
     "test:ci-scripts": "node --test \"scripts/*.test.mjs\" \"scripts/ci/*.test.mjs\"",
+    "demo:tour": "node scripts/record-tour.mjs",
     "visual:docker": "node scripts/visual-docker.mjs",
     "coverage:check": "node scripts/coverage-gate.mjs",
     "bundle:check": "node scripts/bundle-budget.mjs",

@@ -2,7 +2,7 @@
   "$schema": "https://unpkg.com/knip@6/schema.json",
   "ignoreWorkspaces": ["examples/vanilla/packages/*"],
   "ignore": ["**/gql/**"],
-  "ignoreBinaries": ["portless"],
+  "ignoreBinaries": ["portless", "ffmpeg"],
   "workspaces": {
     ".": {},
     "apps/*": {
