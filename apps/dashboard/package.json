@@ -15,15 +15,15 @@
     "@blog/contract": "workspace:*",
     "@graphql-typed-document-node/core": "^3.2.0",
     "graphql": "^16.11.0",
-    "vue": "^3.5.18"
+    "vue": "^3.5.47"
   },
   "devDependencies": {
     "@blog/api": "workspace:*",
     "@blog/build-config": "workspace:*",
-    "@rspack/cli": "^2.3.0",
-    "@rspack/core": "^2.3.0",
-    "@rspack/dev-server": "^2.2.2",
-    "@vue/compiler-sfc": "^3.5.18",
+    "@rspack/cli": "^2.3.6",
+    "@rspack/core": "^2.3.6",
+    "@rspack/dev-server": "^2.2.3",
+    "@vue/compiler-sfc": "^3.5.47",
     "vue-loader": "^17.4.2"
   }
 }
