@@ -12,24 +12,24 @@
   "dependencies": {
     "@apollo/client": "^3.13.8",
     "@blog/contract": "workspace:*",
-    "@radix-ui/react-slot": "^1.5.0",
+    "@radix-ui/react-slot": "^1.5.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "graphql": "^16.11.0",
-    "lucide-react": "^1.65.0",
+    "lucide-react": "^1.94.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "react-router-dom": "^7.6.0",
-    "tailwind-merge": "^3.7.0"
+    "react-router-dom": "^7.18.8",
+    "tailwind-merge": "^3.7.3"
   },
   "devDependencies": {
     "@blog/build-config": "workspace:*",
-    "@module-federation/vite": "^1.23.7",
+    "@module-federation/vite": "^1.26.1",
     "@storybook/react-vite": "^9.1.0",
-    "@tailwindcss/vite": "^4.3.3",
-    "@vitejs/plugin-react": "^6.1.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.1",
     "storybook": "^9.1.0",
-    "tailwindcss": "^4.3.3",
+    "tailwindcss": "^4.3.5",
     "vite": "^8.3.5"
   }
 }
