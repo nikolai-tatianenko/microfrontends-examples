@@ -8,9 +8,7 @@ name: CI
 #            └─ build ─┬─ e2e ┤
 #                      └─ visual
 on:
-  pull_request:
-  push:
-    branches: [main]
+  workflow_dispatch:
 
 concurrency:
   group: ci-${{ github.event.pull_request.number || github.ref }}

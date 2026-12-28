@@ -6,8 +6,6 @@ name: Update visual baselines
 #   - a maintainer comments `/update-snapshots` on a PR from this repository
 on:
   workflow_dispatch:
-  issue_comment:
-    types: [created]
 
 concurrency:
   group: update-snapshots-${{ github.event.issue.number || github.ref }}

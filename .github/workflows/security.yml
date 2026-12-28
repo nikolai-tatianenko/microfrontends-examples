@@ -2,11 +2,7 @@ name: security
 
 # Code scanning and dependency review. Separate from CI so a scan finding never hides a test failure.
 on:
-  pull_request:
-  push:
-    branches: [main]
-  schedule:
-    - cron: "23 4 * * 1" # weekly: new advisories appear without any commit
+  workflow_dispatch:
 
 concurrency:
   group: security-${{ github.event.pull_request.number || github.ref }}

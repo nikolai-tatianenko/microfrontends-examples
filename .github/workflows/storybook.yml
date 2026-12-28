@@ -3,14 +3,6 @@ name: storybook
 # Publishes the design-system documentation (Storybook) to GitHub Pages.
 # One-time setup: repository Settings -> Pages -> Source = "GitHub Actions".
 on:
-  push:
-    branches: [main]
-    paths:
-      - "packages/tokens/**"
-      - "packages/ui/**"
-      - "pnpm-lock.yaml"
-      - "apps/*/src/**/*.stories.tsx"
-      - ".github/workflows/storybook.yml"
   workflow_dispatch:
 
 concurrency:
